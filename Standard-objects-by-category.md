@@ -1,6 +1,6 @@
 ## Value properties
 
-- These global properties return a simple value. They have no properties or methods.
+These global properties return a simple value. They have no properties or methods.
 
 * [Infinity]()
 * [NaN]()
@@ -9,7 +9,7 @@
 
 ## Function properties
 
-- These global functions—functions which are called globally, rather than on an object—directly return their results to the caller.
+These global functions—functions which are called globally, rather than on an object—directly return their results to the caller.
 
 * eval()
 * uneval() 
@@ -31,7 +31,7 @@
 
 ## Fundamental objects
 
-- These are the fundamental, basic objects upon which all other objects are based. This includes general objects, booleans, functions, and symbols.
+These are the fundamental, basic objects upon which all other objects are based. This includes general objects, booleans, functions, and symbols.
 
 * Object
 * Function
@@ -40,7 +40,7 @@
 
 ## Error objects
 
-- Error objects are a special type of fundamental object. They include the basic Error type, as well as several specialized error types.
+Error objects are a special type of fundamental object. They include the basic Error type, as well as several specialized error types.
 
 * Error
 * AggregateError 
@@ -54,7 +54,7 @@
 
 ## Numbers and dates
 
-- These are the base objects representing numbers, dates, and mathematical calculations.
+These are the base objects representing numbers, dates, and mathematical calculations.
 
 * Number
 * BigInt
@@ -62,7 +62,8 @@
 * Date 
 
 ### Text processing
-* These objects represent strings and support manipulating them.
+
+These objects represent strings and support manipulating them.
 
 * String
 * RegExp
@@ -129,6 +130,9 @@ Additions to the ECMAScript core for language-sensitive functionalities.
 * Intl.PluralRules
 * Intl.RelativeTimeFormat
 * Intl.Locale
+
+### Web Assembly
+
 * WebAssembly
 * WebAssembly
 * WebAssembly.Module
@@ -138,6 +142,4 @@ Additions to the ECMAScript core for language-sensitive functionalities.
 * WebAssembly.CompileError
 * WebAssembly.LinkError
 * WebAssembly.RuntimeError
-* Other
-* arguments
 
